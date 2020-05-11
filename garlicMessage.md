@@ -6,7 +6,7 @@ Data structure of the Garlic Message. Note that a GarlicMessage is a Flaschenpos
 * public key (65 bytes of the public key for DH to obtain the AES secret key)
 * length of the encrypted content (int -> x)
 * encrypted content (x bytes)
-* signature
+* signature (bytes with dynamic length)
 
 ### Decrypted Data Structure
 * number of containing nested messages (int)
