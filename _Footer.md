@@ -1,0 +1,1 @@
+This is a temporary documentation of the data structures of the flaschenpost and garlic message for the transfer via network.
