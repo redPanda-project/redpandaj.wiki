@@ -10,4 +10,4 @@ Data structure of the Garlic Message. Note that a GarlicMessage is a Flaschenpos
 
 ### Decrypted Data Structure
 * number of containing nested messages (int)
-* nested messages (bytes parsed by each GMContent)
+* nested messages (number of bytes followed by the bytes of each GMContent)
